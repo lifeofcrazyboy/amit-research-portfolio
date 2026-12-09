@@ -1,7 +1,29 @@
 {
   "orcid": "0000-0001-5732-4725",
-  "checked_at": "2026-12-08T16:55:46Z",
+  "checked_at": "2026-12-09T19:09:37Z",
   "publications": [
+    {
+      "title": "Characterization of the bulk aerosol complex refractive index during a polluted dust event over the Western Himalayas",
+      "authors": "Amit Singh Chandel, Chandan Sarangi, Nurun Nahar, Saqib Ahmad Zargar, Poul Cherian, Xena Mansoura, Vijay P. Kanawade, Bhishma Tyagi, Antti-Pekka Hyvärinen, Aki Virkkula, Harendra S. Negi, Swarup China, Rakesh K. Hooda",
+      "journal": "Atmospheric Chemistry and Physics",
+      "year": 2026,
+      "type": "journal-article",
+      "doi": "10.5194/acp-26-17605-2026",
+      "url": "https://doi.org/10.5194/acp-26-17605-2026",
+      "source": "ORCID",
+      "put_code": 236076068
+    },
+    {
+      "title": "Characterization of the complex refractive index of a polluted dust storm over the Western Himalayas",
+      "authors": "Amit Singh Chandel, Chandan Sarangi, Nurun Nahar, Saqib Ahmad Zargar, Poul Cherian, Xena Mansoura, Vijay P. Kanawade, Bhishma Tyagi, Antti-Pekka Hyvärinen, Aki Virkkula, Harendra S. Negi, Swarup China, Rakesh K. Hooda",
+      "journal": "",
+      "year": 2026,
+      "type": "preprint",
+      "doi": "10.5194/egusphere-2026-424",
+      "url": "https://doi.org/10.5194/egusphere-2026-424",
+      "source": "ORCID",
+      "put_code": 236076067
+    },
     {
       "title": "Elemental characterization of PM10 sources in the Pristine High-altitude Western Himalayan region",
       "authors": "Saurabh, Chandel, A. S., Sarangi, C., Ningombam, S. S., Negi, H. S., & Bhattu, D.",
